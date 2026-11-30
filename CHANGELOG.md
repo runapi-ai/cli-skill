@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.3.2](https://github.com/runapi-ai/cli-skill/releases/tag/v0.3.2) - 2026-11-30
+
+### Changed
+- Update Suno model references and examples in the RunAPI CLI skill from legacy versions to `suno-v6`.
+
+### Fixed
+- Document that a wait timeout leaves the task running and how to retrieve it with the task ID and runapi get command from the JSON error details.
+
+
 ## [v0.3.1](https://github.com/runapi-ai/cli-skill/releases/tag/v0.3.1) - 2026-09-28
 
 ### Added
