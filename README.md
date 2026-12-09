@@ -64,7 +64,7 @@ Install the runapi-cli skill for me:
 
 ```bash
 # Generate music (sync — polls until done)
-runapi suno generate --input-file request.json
+runapi suno text-to-music --input-file request.json
 
 # Generate video (async — returns immediately)
 runapi kling text-to-video --async --input-file request.json
