@@ -3,8 +3,6 @@
   "version": "0.4.0",
   "description": "RunAPI CLI skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/runapi-cli/SKILL.md"
-    }
+    "./skills/runapi-cli"
   ]
 }
